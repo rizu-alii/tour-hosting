@@ -1,0 +1,31 @@
+{
+  "kpis": [
+    { "label": "Total Tours", "value": 1250 },
+    { "label": "Active Users", "value": 850 },
+    { "label": "Total Bookings", "value": 2300 },
+    { "label": "Average Rating", "value": 4.8 }
+  ],
+  "monthlyBookings": [
+    { "month": "Jan", "bookings": 120 },
+    { "month": "Feb", "bookings": 118 },
+    { "month": "Mar", "bookings": 92 },
+    { "month": "Apr", "bookings": 110 },
+    { "month": "May", "bookings": 98 },
+    { "month": "Jun", "bookings": 78 }
+  ],
+  "categories": [
+    { "name": "Adventure", "value": 100 },
+    { "name": "Cultural", "value": 70 },
+    { "name": "Relaxation", "value": 85 },
+    { "name": "Culinary", "value": 80 }
+  ],
+  "revenue": [
+    { "month": "Jan", "value": 30 },
+    { "month": "Feb", "value": 22 },
+    { "month": "Mar", "value": 28 },
+    { "month": "Apr", "value": 12 },
+    { "month": "May", "value": 45 },
+    { "month": "Jun", "value": 35 }
+  ]
+}
+

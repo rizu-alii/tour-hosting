@@ -1,0 +1,157 @@
+{
+  "filters": {
+    "categories": ["Adventure", "Cultural", "Relaxation", "Wildlife"],
+    "statuses": ["Active", "Inactive"]
+  },
+  "tours": [
+    {
+      "id": "t1",
+      "name": "Explore the Wonders of the Andes",
+      "category": "Adventure",
+      "price": 2500,
+      "currency": "USD",
+      "durationDays": 7,
+      "startDate": "2024-07-15",
+      "endDate": "2024-07-22",
+      "status": "Active",
+      "country": "South America",
+      "cities": ["Cusco", "Machu Picchu"],
+      "thumbnail": "https://images.unsplash.com/photo-1547949003-9792a18a2601?q=80&w=1200&auto=format&fit=crop",
+      "description": "Embark on an unforgettable journey through the breathtaking landscapes of the Andes Mountains. This tour offers a unique blend of cultural immersion, thrilling activities, and stunning natural beauty.",
+      "itinerary": [
+        { "title": "Day 1: Arrival in Cusco", "note": "Arrive in Cusco and settle into your hotel." },
+        { "title": "Day 2: Exploring Cusco", "note": "Visit Sacsayhuamán and other ruins." },
+        { "title": "Day 3: Inca Trail Hike", "note": "Begin the trek to Machu Picchu." },
+        { "title": "Day 4: Machu Picchu", "note": "Explore the ancient city." },
+        { "title": "Day 5: Return to Cusco", "note": "Depart from Cusco." }
+      ],
+      "rating": {
+        "average": 4.6,
+        "reviews": 125,
+        "distribution": { "5": 40, "4": 30, "3": 20, "2": 5, "1": 5 }
+      }
+    },
+    {
+      "id": "t2",
+      "name": "Paris City Tour",
+      "category": "Cultural",
+      "price": 10000,
+      "durationDays": 5,
+      "startDate": "2024-08-01",
+      "endDate": "2024-08-05",
+      "status": "Inactive",
+      "thumbnail": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t3",
+      "name": "Tropical Getaway",
+      "category": "Relaxation",
+      "price": 20000,
+      "durationDays": 10,
+      "startDate": "2024-09-10",
+      "endDate": "2024-09-20",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t4",
+      "name": "Hiking in the Rockies",
+      "category": "Adventure",
+      "price": 12000,
+      "durationDays": 6,
+      "startDate": "2024-10-05",
+      "endDate": "2024-10-10",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t5",
+      "name": "Safari Adventure",
+      "category": "Wildlife",
+      "price": 18000,
+      "durationDays": 8,
+      "startDate": "2024-11-15",
+      "endDate": "2024-11-22",
+      "status": "Inactive",
+      "thumbnail": "https://images.unsplash.com/photo-1508672019048-805c876b67e2?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t6",
+      "name": "Tokyo Highlights",
+      "category": "Cultural",
+      "price": 22000,
+      "durationDays": 6,
+      "startDate": "2024-09-05",
+      "endDate": "2024-09-11",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t7",
+      "name": "Greek Islands Cruise",
+      "category": "Relaxation",
+      "price": 26000,
+      "durationDays": 9,
+      "startDate": "2024-07-28",
+      "endDate": "2024-08-06",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t8",
+      "name": "Patagonia Trek",
+      "category": "Adventure",
+      "price": 24000,
+      "durationDays": 12,
+      "startDate": "2024-10-12",
+      "endDate": "2024-10-24",
+      "status": "Inactive",
+      "thumbnail": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t9",
+      "name": "Marrakech Markets",
+      "category": "Cultural",
+      "price": 9000,
+      "durationDays": 4,
+      "startDate": "2024-08-18",
+      "endDate": "2024-08-22",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1544989164-31dc3c645987?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t10",
+      "name": "Bali Wellness Retreat",
+      "category": "Relaxation",
+      "price": 17000,
+      "durationDays": 7,
+      "startDate": "2024-09-20",
+      "endDate": "2024-09-27",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t11",
+      "name": "Norway Fjords",
+      "category": "Adventure",
+      "price": 21000,
+      "durationDays": 8,
+      "startDate": "2024-07-10",
+      "endDate": "2024-07-18",
+      "status": "Inactive",
+      "thumbnail": "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "t12",
+      "name": "Bangkok Street Food",
+      "category": "Cultural",
+      "price": 8000,
+      "durationDays": 3,
+      "startDate": "2024-12-05",
+      "endDate": "2024-12-08",
+      "status": "Active",
+      "thumbnail": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=400&auto=format&fit=crop"
+    }
+  ]
+}
+
